@@ -1,0 +1,8 @@
+{
+  "upstream_tag": "3.26.32",
+  "upstream_commit": "37072e61be384c5a5feed3a249f1121fde7cbfb6",
+  "failed_steps": [
+    "Check reader menu integration first"
+  ],
+  "run_url": "https://github.com/aldev814/legado-with-MD3/actions/runs/46536735550/attempts/1"
+}
