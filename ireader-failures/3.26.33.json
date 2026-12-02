@@ -1,0 +1,8 @@
+{
+  "upstream_tag": "3.26.33",
+  "upstream_commit": "b2a2eec9d4e264ea0a5e0278c3dca2c49c23050d",
+  "failed_steps": [
+    "Run unit tests, lint, architecture check and Release/R8 build"
+  ],
+  "run_url": "https://github.com/aldev814/legado-with-MD3/actions/runs/46897010682/attempts/1"
+}
