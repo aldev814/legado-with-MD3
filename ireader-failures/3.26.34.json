@@ -1,0 +1,9 @@
+{
+  "upstream_tag": "3.26.34",
+  "upstream_commit": "e4e2580be5902657727f321a47e70951df2a9aaa",
+  "failed_steps": [
+    "Check reader menu integration first",
+    "Run unit tests, lint, architecture check and Release/R8 build"
+  ],
+  "run_url": "https://github.com/aldev814/legado-with-MD3/actions/runs/47586467256/attempts/1"
+}
